@@ -228,7 +228,7 @@ The broader research question remains open.
 Python 3.8 or later is required.
 
 ```bash
-python src/abc_safe_v2.py
+python abc_safe_v2.py.
 ```
 
 ## Scientific References
